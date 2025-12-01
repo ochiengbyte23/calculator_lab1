@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Calculator</title>
+</head>
+
+<body>
+    <div class="main-container">
+        <div class="calc-container">
+            <div id="display">
+
+            </div>
+            <!--keypads-->
+            <div id="buttons-container">
+                <div class="btn btn-operator history" onclick="alert(getHistory())">H</div>
+                <div class="btn btn-operator" onclick="clearInput()">C</div>
+                <div class="btn btn-operator" onclick="eraseNumber()">&rarr;</div>
+                <div class="btn btn-operator" onclick="insertNumber('/')">/</div>
+
+                <div class="btn btn-number" onclick="insertNumber(7)">7</div>
+                <div class="btn btn-number" onclick="insertNumber(8)">8</div>
+                <div class="btn btn-number" onclick="insertNumber(9)">9</div>
+                <div class="btn btn-operator" onclick="insertNumber('*')">*</div>
+
+
+                <div class="btn btn-number" onclick="insertNumber(4)">4</div>
+                <div class="btn btn-number" onclick="insertNumber(5)">5</div>
+                <div class="btn btn-number" onclick="insertNumber(6)">6</div>
+                <div class="btn btn-operator" onclick="insertNumber('-')">-</div>
+
+
+                <div class="btn btn-number" onclick="insertNumber(1)">1</div>
+                <div class="btn btn-number" onclick="insertNumber(2)">2</div>
+                <div class="btn btn-number" onclick="insertNumber(3)">3</div>
+                <div class="btn btn-operator" onclick="insertNumber('+')">+</div>
+
+                <div class="btn btn-number" onclick="insertNumber(0)">0</div>
+                <div class="btn btn-number dot" onclick="insertNumber('.')">.</div>
+                <div class="btn btn-operator equal" onclick="equalTo()">=</div>
+
+
+
+
+
+
+
+            </div>
+        </div>
+    </div>
+
+    <script src="calculator.js"></script>
+
+</body>
+
+</html>
